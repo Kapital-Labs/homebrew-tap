@@ -13,7 +13,7 @@ kitrove --version
 kitrove --help
 ```
 
-The `kitrove` cask installs the signed CLI from `v0.1.0`. Run `kitrove` to
+The `kitrove` cask installs the signed CLI from `v0.1.2`. Run `kitrove` to
 start. See the [setup and compatibility guide](https://kitrove.dev/docs/) for
 the supported installation paths. To try Kitrove with disposable skills, use a
 new isolated collection and empty destinations.
@@ -113,7 +113,7 @@ This diagnostic does not establish the cause of a reported failure on another Ma
 
 Run `kitrove --help` for a short command list and `kitrove apply --help` for
 focused help. On macOS, **Check collection storage** can preview preservation
-of eligible retained files. See the [retained file recovery guide](https://github.com/Kapital-Labs/kitrove/blob/v0.1.0/docs/QUARANTINE-RECOVERY.md)
+of eligible retained files. See the [retained file recovery guide](https://github.com/Kapital-Labs/kitrove/blob/v0.1.2/docs/QUARANTINE-RECOVERY.md)
 if doctor reports a different device ID and matching file ID. Start with a
 read-only preview.
 
@@ -126,7 +126,7 @@ payloads, credentials and native lifecycle directives remain unsupported.
 Original sources remain unchanged.
 
 See the [current quick collection guide](https://github.com/Kapital-Labs/kitrove/blob/main/docs/SETUP-QUICK-ADOPTION.md)
-and [0.1.0 release notes](https://github.com/Kapital-Labs/kitrove/releases/tag/v0.1.0).
+and [0.1.2 release notes](https://github.com/Kapital-Labs/kitrove/releases/tag/v0.1.2).
 
 When sharing, choose a shared folder or **Git repository**. Paste an existing
 clone URL or type `c` for instructions to create an empty private repository on
@@ -215,9 +215,11 @@ First launch may require network access. This remains a prerelease, not stable
 support. Homebrew replacement does not provide the custom installer's state locks,
 retained rollback kits or recovery protocol. Binary downgrade is not data rollback.
 
-## 0.1.0 release review
+## 0.1.2 release review
 
-See the [0.1.0 review](REVIEW-010.md) for provenance and package checks.
+See the [0.1.2 review](REVIEW-011.md) for provenance and package checks.
+
+See the [0.1.0 review](REVIEW-010.md) for the previous regular release.
 
 ## Historical RC5.24 release review
 
