@@ -1,6 +1,6 @@
 cask "kitrove" do
-  version "0.1.2"
-  sha256 "b51576ffbc9d0ccccef7cca5bea7e0b45ca7b5bb0d0fc8a1fcecea868636172b"
+  version "0.1.3"
+  sha256 "dcb3646d7cabeb2939bc872d62d7283478c94e301d31b80019e0b54a6148e7b1"
 
   url "https://github.com/Kapital-Labs/kitrove/releases/download/v#{version}/kitrove-cli-aarch64-apple-darwin.tar.xz"
   name "Kitrove"
