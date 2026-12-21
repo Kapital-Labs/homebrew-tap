@@ -40,8 +40,8 @@ end
 '''
 
 CURRENT_CASK = '''cask "kitrove" do
-  version "0.1.7"
-  sha256 "4f7b636307f74ed29ae33b92c7bb5d415060829e3b6c41ef000ea681adf175be"
+  version "0.1.8"
+  sha256 "2efe74223cff58ae311317939e765cab9631a4406db41516581ecb902aad6696"
 
   url "https://github.com/Kapital-Labs/kitrove/releases/download/v#{version}/kitrove-cli-aarch64-apple-darwin.tar.xz"
   name "Kitrove"
@@ -95,13 +95,13 @@ class PackageTests(unittest.TestCase):
         install = readme.split("## Install\n", 1)[1].split("## Start", 1)[0]
         self.assertIn("brew install --cask kapital-labs/tap/kitrove\n", install)
         self.assertNotIn("brew install --cask kapital-labs/tap/kitrove-rc", install)
-        self.assertIn("v0.1.7", install)
-        self.assertIn("signed CLI from `v0.1.7`", install)
+        self.assertIn("v0.1.8", install)
+        self.assertIn("signed CLI from `v0.1.8`", install)
         self.assertIn("## Existing installations", readme)
 
-    def test_current_channel_selects_reviewed_017_without_changing_old_casks(self):
+    def test_current_channel_selects_reviewed_018_without_changing_old_casks(self):
         current = (ROOT / "Casks/kitrove.rb").read_text()
-        self.assertIn('version "0.1.7"', current)
+        self.assertIn('version "0.1.8"', current)
         self.assertIn('conflicts_with cask: ["kitrove-rc", "kitrove-rc@5.5"]', current)
         self.assertEqual(hashlib.sha256((ROOT / "Casks/kitrove-rc@5.5.rb").read_bytes()).hexdigest(),
                          "816c4c8e37215e61df182b66f865997ec689d84da648eac7379f7d64f3c165d1")
@@ -109,7 +109,7 @@ class PackageTests(unittest.TestCase):
     def test_latest_onboarding_covers_numbered_exclusions_and_keeps_confirmation(self):
         readme = (ROOT / "README.md").read_text()
         install = readme.split("## Install\n", 1)[1].split("## Start", 1)[0]
-        self.assertIn("v0.1.7", install)
+        self.assertIn("v0.1.8", install)
         self.assertIn("all,-3,-8", readme)
         self.assertIn("Enter previews", readme)
         self.assertIn("sequential", readme)
