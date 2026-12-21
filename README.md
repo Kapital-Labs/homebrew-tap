@@ -13,7 +13,7 @@ kitrove --version
 kitrove --help
 ```
 
-The `kitrove` cask installs the signed CLI from `v0.1.7`. Run `kitrove` to
+The `kitrove` cask installs the signed CLI from `v0.1.8`. Run `kitrove` to
 start. See the [setup and compatibility guide](https://kitrove.dev/docs/) for
 the supported installation paths. To try Kitrove with disposable skills, use a
 new isolated collection and empty destinations.
@@ -126,7 +126,7 @@ payloads, credentials and native lifecycle directives remain unsupported.
 Original sources remain unchanged.
 
 See the [current quick collection guide](https://github.com/Kapital-Labs/kitrove/blob/main/docs/SETUP-QUICK-ADOPTION.md)
-and [0.1.7 release notes](https://github.com/Kapital-Labs/kitrove/releases/tag/v0.1.7).
+and [0.1.8 release notes](https://github.com/Kapital-Labs/kitrove/releases/tag/v0.1.8).
 
 When sharing, choose a shared folder or **Git repository**. Paste an existing
 clone URL or type `c` for instructions to create an empty private repository on
@@ -211,9 +211,13 @@ signature, notarization and quarantine checks. Synthetic collection and harness
 canaries remained unchanged. Earlier RC3 conflict-refusal evidence remains scoped
 to RC3. These checks do not prove clean-Mac online/offline first launch, Intel Mac,
 Linux, Windows, or preservation of every populated real-user state layout.
-First launch may require network access. This remains a prerelease, not stable
-support. Homebrew replacement does not provide the custom installer's state locks,
+First launch may require network access. The historical RC checks apply to the
+listed versions. Homebrew replacement does not provide the custom installer's state locks,
 retained rollback kits or recovery protocol. Binary downgrade is not data rollback.
+
+## 0.1.8 release review
+
+See the [0.1.8 review](REVIEW-018.md) for provenance and package checks.
 
 ## 0.1.7 release review
 
